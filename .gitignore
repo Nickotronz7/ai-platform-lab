@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig*
+
+# Terraform (.terraform.lock.hcl is committed on purpose: it pins providers)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+*.tfplan
+
+# Python
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Helm
+**/charts/*.tgz
+
+# OS / editor
+.DS_Store
+.vscode/
