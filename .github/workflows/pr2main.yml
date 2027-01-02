@@ -6,6 +6,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Lint yaml
-        run: echo 'Test'
+        run: exit 1
   # lintHELMcharts:
   # scan4secrets:
