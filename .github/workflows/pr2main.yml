@@ -1,0 +1,11 @@
+name: Main defender
+run-name: ${{ github.actor }}
+on: pull_request
+jobs:
+  lintYAML:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lint yaml
+        run: echo 'Test'
+  # lintHELMcharts:
+  # scan4secrets:
