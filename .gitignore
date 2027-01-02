@@ -25,3 +25,6 @@ __pycache__/
 # OS / editor
 .DS_Store
 .vscode/
+
+#Nicks things
+ai-platform-engineer.md
