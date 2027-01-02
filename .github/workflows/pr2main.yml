@@ -9,3 +9,15 @@ jobs:
         run: exit 1
   # lintHELMcharts:
   # scan4secrets:
+
+
+  # TODO: design notes for the required check
+  # - Don't filter with `paths` in the trigger: the workflow wouldn't start and
+  #   the required check would stay pending, blocking the PR.
+  # - Put the conditions in each job with `if`, so the workflow always runs.
+  # - Add a final job that `needs` the other three. It will be the only check
+  #   required by the branch protection rule on main.
+  # - The final job must always run, even if a previous job fails. By default it
+  #   would be skipped, and GitHub counts a skipped check as passed.
+  # - The final job accepts `success` and `skipped` (from an `if`) as valid.
+  #   It must fail on `failure` or `cancelled`.
